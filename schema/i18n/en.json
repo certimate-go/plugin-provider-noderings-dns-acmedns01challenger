@@ -1,0 +1,7 @@
+{
+  "plugin.noderings-dns.name": "NodeRings",
+  "plugin.noderings-dns.description": "ACME DNS-01 via NodeRings.",
+  "plugin.noderings-dns.access.token": "Token",
+  "plugin.noderings-dns.config.organizationId": "Organization ID",
+  "plugin.noderings-dns.config.httpTimeout": "API request timeout in seconds"
+}

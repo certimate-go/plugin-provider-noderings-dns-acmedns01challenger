@@ -1,0 +1,7 @@
+{
+  "plugin.noderings-dns.name": "NodeRings",
+  "plugin.noderings-dns.description": "通过 NodeRings 完成 ACME DNS-01 验证。",
+  "plugin.noderings-dns.access.token": "令牌",
+  "plugin.noderings-dns.config.organizationId": "组织 ID",
+  "plugin.noderings-dns.config.httpTimeout": "HTTP 超时"
+}

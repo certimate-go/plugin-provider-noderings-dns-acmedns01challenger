@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "noderings-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.noderings-dns.access.token",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

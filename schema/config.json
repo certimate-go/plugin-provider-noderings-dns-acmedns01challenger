@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "noderings-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "organizationId",
+        "valueType": "text",
+        "labelKey": "plugin.noderings-dns.config.organizationId"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.noderings-dns.config.httpTimeout"
+      }
+    ]
+  }
+}
